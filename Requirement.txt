@@ -1,0 +1,9 @@
+Usage Instructions
+
+When running the code on a different device, update folder_path to the directory that contains the Model Output.xlsx file.
+
+folder_path = r"C:\Users\YourUserName\Documents\Project"  # Replace with the folder containing Model Output.xlsx on your computer
+file_name = "Model Output.xlsx"
+file_path = os.path.join(folder_path, file_name)
+
+Make sure the Excel file is named exactly Model Output.xlsx. The code uses the following libraries: pandas 3.0.2, numpy 2.4.4, matplotlib 3.10.8, scipy 1.17.1, openpyxl 3.1.5, and pip 26.0.1.
